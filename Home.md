@@ -1,3 +1,3 @@
 Welcome to the Software-Engineering-Project wiki!
 
-Please visit voidminded.com/sbis/ or sepehr.im/sbis/ for full documentation.
+Please visit [Man Page](http://voidminded.com/sbis/) or [Man Page](http://sepehr.im/sbis/) for full documentation.
